@@ -1,0 +1,4 @@
+name: AI YouTube Shorts
+
+on:
+  workflow_dispatch:
